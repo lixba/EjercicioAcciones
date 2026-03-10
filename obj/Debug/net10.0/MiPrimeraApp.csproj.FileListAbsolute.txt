@@ -1,0 +1,14 @@
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\bin\Debug\net10.0\MiPrimeraApp.exe
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\bin\Debug\net10.0\MiPrimeraApp.deps.json
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\bin\Debug\net10.0\MiPrimeraApp.runtimeconfig.json
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\bin\Debug\net10.0\MiPrimeraApp.dll
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\bin\Debug\net10.0\MiPrimeraApp.pdb
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.AssemblyInfoInputs.cache
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.AssemblyInfo.cs
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.csproj.CoreCompileInputs.cache
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.dll
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\refint\MiPrimeraApp.dll
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.pdb
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\MiPrimeraApp.genruntimeconfig.cache
+C:\Users\UV\Desktop\GitHub\Ejercicio2\MiPrimeraApp\obj\Debug\net10.0\ref\MiPrimeraApp.dll
